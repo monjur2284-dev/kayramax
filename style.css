@@ -1,0 +1,129 @@
+:root {
+    --primary: #008037;
+    --secondary: #ff9800;
+    --dark: #1f2937;
+    --light-bg: #f9fafb;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container { max-width: 1000px; margin: auto; padding: 0 20px; }
+
+/* Global Section Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    color: var(--primary);
+}
+
+/* Top Bar */
+.top-bar { background: var(--dark); color: #fff; text-align: center; padding: 10px; font-weight: 600; }
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&q=80');
+    background-size: cover;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+.logo span { color: var(--secondary); }
+.hero h2 { font-size: 2.5rem; margin-top: 20px; }
+.cta-button {
+    display: inline-block;
+    background: var(--secondary);
+    color: white;
+    padding: 18px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    margin-top: 30px;
+    transition: 0.3s;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Timer */
+.offer-timer { background: #fff3cd; color: #856404; text-align: center; padding: 30px 0; border-bottom: 2px dashed #ff9800; }
+#timer { font-size: 2rem; font-weight: bold; color: #d32f2f; }
+
+/* Features */
+.features { display: flex; justify-content: space-around; padding: 60px 0; text-align: center; }
+.feature-item .icon { font-size: 3rem; margin-bottom: 15px; display: block; }
+
+/* Ingredients */
+.ingredients { background: #fff; padding: 60px 0; }
+.ing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.ing-item { text-align: center; padding: 25px; border: 1px solid #eee; border-radius: 15px; }
+.ing-item img { width: 70px; margin-bottom: 15px; }
+
+/* Testimonials */
+.testimonials { padding: 60px 0; background: #e8f5e9; }
+.testimonial-slider { display: flex; gap: 20px; overflow-x: auto; padding-bottom: 20px; }
+.testimonial-card { background: white; padding: 25px; border-radius: 12px; min-width: 300px; border-left: 5px solid var(--secondary); }
+
+/* Order Form */
+.order-area { padding: 80px 0; }
+.order-card { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+input, textarea { width: 100%; padding: 14px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; }
+.product-info { background: #f0fdf4; padding: 15px; border-radius: 8px; margin-bottom: 20px; text-align: center; }
+.submit-btn { width: 100%; background: var(--primary); color: white; padding: 18px; border: none; border-radius: 8px; font-size: 1.3rem; font-weight: bold; cursor: pointer; transition: 0.3s; }
+.submit-btn:hover { background: #00642b; }
+
+.guarantee-badge { text-align: center; margin-top: 30px; }
+.guarantee-badge img { width: 80px; margin-bottom: 10px; }
+
+/* FAQ */
+.faq { padding: 60px 0; }
+.faq-item { background: white; padding: 20px; margin-bottom: 10px; border-radius: 8px; border: 1px solid #ddd; }
+
+footer { background: var(--dark); color: white; text-align: center; padding: 25px; margin-top: 50px; }
+
+.hidden { display: none; }
+/* Floating Call Button Style */
+.call-btn-wrapper {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.floating-call-btn {
+    background-color: #25d366; /* Green color */
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    animation: bounce 2s infinite;
+}
+
+.floating-call-btn img {
+    width: 25px;
+    filter: brightness(0) invert(1);
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
